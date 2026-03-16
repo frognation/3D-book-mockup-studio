@@ -1,0 +1,5 @@
+{
+  "name": "3D Book Mockup Studio",
+  "description": "A high-fidelity 3D book mockup generator using Three.js. Customize dimensions, upload cover and spine images, and interact with a real-time rotating 3D book in a cinematic environment.",
+  "requestFramePermissions": []
+}
